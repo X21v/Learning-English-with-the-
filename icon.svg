@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#5a2f0e"/>
+<circle cx="256" cy="256" r="190" fill="#fdf1dc"/>
+<text x="256" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="150" font-weight="700" fill="#5a2f0e">Aa</text>
+<circle cx="390" cy="390" r="48" fill="#f28c28"/>
+<path d="M365 390l17 17 34-38" fill="none" stroke="#fffaf0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

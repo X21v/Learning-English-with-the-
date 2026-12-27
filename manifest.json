@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "מילים לאמירנט",
+  "short_name": "אמירנט",
+  "description": "אפליקציה ללימוד אוצר מילים באנגלית למבחן אמירנט",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf1dc",
+  "theme_color": "#5a2f0e",
+  "lang": "he",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
