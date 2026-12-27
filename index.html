@@ -6,9 +6,17 @@
 <title>הכנה לאמירנט — לימוד אנגלית</title>
 <meta name="description" content="אפליקציה ללימוד אנגלית ולהכנה למבחן אמירנט: דקדוק, אוצר מילים, תרגול, האזנה וסימולציות.">
 <meta name="theme-color" content="#2F4B9A">
+<link rel="manifest" href="./manifest.json">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232F4B9A'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='white' font-family='Arial'>A</text></svg>">
 <link rel="stylesheet" href="styles.css">
 </head>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
 <body>
 <div id="app" dir="rtl" lang="he">
   <nav id="nav" aria-label="ניווט ראשי">
